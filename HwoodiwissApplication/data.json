@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1786526167463,
+  "lastUpdated": 1796380484719,
   "repoUrl": "https://github.com/hwoodiwiss/HwoodiwissApplication",
   "entries": {
     "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks": [
@@ -190,6 +190,57 @@
             "unit": "ns",
             "range": "± 2046.7612095264128",
             "bytesAllocated": 13329
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "hwoodiwiss"
+          },
+          "committer": {
+            "username": "hwoodiwiss"
+          },
+          "sha": "3e34dc969c0c6e4fc0ed0be9719a92873c1a9686",
+          "message": "Update dependencies and align OpenTelemetry versions with target frameworks",
+          "timestamp": "2026-12-04T10:32:27Z",
+          "url": "https://github.com/hwoodiwiss/HwoodiwissApplication/commit/3e34dc969c0c6e4fc0ed0be9719a92873c1a9686"
+        },
+        "date": 1796380484719,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks.Health",
+            "value": 19867.87964873953,
+            "unit": "ns",
+            "range": "± 1279.4054161087909",
+            "bytesAllocated": 10584
+          },
+          {
+            "name": "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks.Configuration",
+            "value": 96071.86192255435,
+            "unit": "ns",
+            "range": "± 2349.35034089272",
+            "bytesAllocated": 22505
+          },
+          {
+            "name": "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks.WeatherForecast",
+            "value": 58146.1461937314,
+            "unit": "ns",
+            "range": "± 2085.8226162070437",
+            "bytesAllocated": 13137
           }
         ]
       }
