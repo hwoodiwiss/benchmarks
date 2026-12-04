@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1786526461261,
+  "lastUpdated": 1796381427622,
   "repoUrl": "https://github.com/hwoodiwiss/HwoodiwissApplication",
   "entries": {
     "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks": [
@@ -152,6 +152,57 @@
             "unit": "ns",
             "range": "± 1551.5995748637627",
             "bytesAllocated": 13148
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "hwoodiwiss"
+          },
+          "committer": {
+            "username": "web-flow"
+          },
+          "sha": "2d6caeaccd76a88fb4022dae31a1f069ee538217",
+          "message": "Update to .NET 11 (#251)\n\n* Update to .NET 11 Preview 2\n\n* Normalize line endings for clean merge\n\n* Update to .NET 11 Preview 4 (#155)\n\n* Enable runtime async\n\nEnables RuntimeAsync so we can see if there is a performance impact\n\n* Make Runtime Async enabled from .NET 11 onwards\n\n* Update to .NET 11 Preview 5 (#168)\n\nUpdates to .NET 11 Preview 5 including enabling AOT SDK\n\n* Update to .NET 11 Preview 6\n\nCo-authored-by: hwoodiwiss <2156707+hwoodiwiss@users.noreply.github.com>\n\n* Update .NET 11 Preview 6 package dependencies\n\nCo-authored-by: hwoodiwiss <2156707+hwoodiwiss@users.noreply.github.com>\n\n* Fix OpenAPI pin for .NET 11\n\n* Use patched OpenAPI version for .NET 11\n\n* Update dependencies and align OpenTelemetry versions with target frameworks\n\n---------\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>",
+          "timestamp": "2026-12-04T10:47:57Z",
+          "url": "https://github.com/hwoodiwiss/HwoodiwissApplication/commit/2d6caeaccd76a88fb4022dae31a1f069ee538217"
+        },
+        "date": 1796381427622,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 7763",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks.Health",
+            "value": 20322.5098997682,
+            "unit": "ns",
+            "range": "± 1132.391371967156",
+            "bytesAllocated": 10584
+          },
+          {
+            "name": "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks.Configuration",
+            "value": 96544.54188193045,
+            "unit": "ns",
+            "range": "± 2872.6151424817276",
+            "bytesAllocated": 22944
+          },
+          {
+            "name": "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks.WeatherForecast",
+            "value": 56576.84066336496,
+            "unit": "ns",
+            "range": "± 2741.92702390657",
+            "bytesAllocated": 13146
           }
         ]
       }
