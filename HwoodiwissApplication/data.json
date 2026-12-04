@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796380484719,
+  "lastUpdated": 1796381222227,
   "repoUrl": "https://github.com/hwoodiwiss/HwoodiwissApplication",
   "entries": {
     "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks": [
@@ -241,6 +241,57 @@
             "unit": "ns",
             "range": "± 2085.8226162070437",
             "bytesAllocated": 13137
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "username": "hwoodiwiss"
+          },
+          "committer": {
+            "username": "hwoodiwiss"
+          },
+          "sha": "bee1cdc53e5da9c7e6e28da0ed80180598163126",
+          "message": "Fix package validation and update GitHub Actions",
+          "timestamp": "2026-12-04T10:44:51Z",
+          "url": "https://github.com/hwoodiwiss/HwoodiwissApplication/commit/bee1cdc53e5da9c7e6e28da0ed80180598163126"
+        },
+        "date": 1796381222227,
+        "metadata": {
+          "environment": {
+            "Architecture": "X64",
+            "BenchmarkDotNetVersion": "0.15.8",
+            "DotNetCliVersion": "11.0.100",
+            "LogicalCoreCount": 4,
+            "OsVersion": "Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)",
+            "PhysicalCoreCount": 2,
+            "PhysicalProcessorCount": 1,
+            "ProcessorName": "AMD EPYC 9V74",
+            "RuntimeVersion": ".NET 10.0.15 (10.0.15, 10.0.1526.53008)"
+          }
+        },
+        "benches": [
+          {
+            "name": "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks.Health",
+            "value": 16325.921397333559,
+            "unit": "ns",
+            "range": "± 625.2982349378602",
+            "bytesAllocated": 10557
+          },
+          {
+            "name": "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks.Configuration",
+            "value": 72186.43174715909,
+            "unit": "ns",
+            "range": "± 3019.1650986177783",
+            "bytesAllocated": 22938
+          },
+          {
+            "name": "HwoodiwissApplication.Benchmarks.HwoodiwissApplicationBenchmarks.WeatherForecast",
+            "value": 46299.64838954381,
+            "unit": "ns",
+            "range": "± 1992.0375891523881",
+            "bytesAllocated": 13157
           }
         ]
       }
